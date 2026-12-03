@@ -9,13 +9,13 @@ warningAsError = true
 [[require]]
 name = "awsLambda-http"
 git = "https://github.com/paulbutcher/lean-aws-lambda"
-rev = "v0.6.1"
+rev = "v0.6.2"
 subDir = "http"
 
 [[require]]
 name = "leanpostgres"
 git = "https://github.com/paulbutcher/leanpostgres"
-rev = "v0.9.0"
+rev = "v0.10.0"
 
 [[require]]
 name = "telemetry"
@@ -66,12 +66,12 @@ subDir = "std"
 [[require]]
 name = "middleware"
 git = "https://github.com/paulbutcher/lean-middleware"
-rev = "v0.22.1"
+rev = "v0.22.2"
 
 [[require]]
 name = "authentication"
 git = "https://github.com/paulbutcher/lean-authentication"
-rev = "v0.26.1"
+rev = "v0.27.0"
 
 [[require]]
 name = "leanmigratePostgres"
@@ -82,19 +82,19 @@ subDir = "postgres"
 [[require]]
 name = "middleware-cookiestore"
 git = "https://github.com/paulbutcher/lean-middleware"
-rev = "v0.22.1"
+rev = "v0.22.2"
 subDir = "cookiestore"
 
 [[require]]
 name = "middleware-tracing"
 git = "https://github.com/paulbutcher/lean-middleware"
-rev = "v0.22.1"
+rev = "v0.22.2"
 subDir = "tracing"
 
 [[require]]
 name = "middleware-assets"
 git = "https://github.com/paulbutcher/lean-middleware"
-rev = "v0.22.1"
+rev = "v0.22.2"
 subDir = "assets"
 
 [[require]]
